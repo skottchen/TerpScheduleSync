@@ -303,6 +303,7 @@ async function createEvent(token, colorId, currSemesterStartDay, courseName, cou
 
 function getCurrSemesterStartDate() {
     let startDate = "";
+
     if (currSemester == "Fall 2023") {
         startDate = "2023-08-28";
     } else if (currSemester == "Winter 2024") {
@@ -326,7 +327,7 @@ function getCurrSemesterStartDate() {
     } else if (currSemester == "Fall 2025") {
         startDate = "2025-09-02";
     } else if (currSemester == "Winter 2026") {
-        startDate = "2026-01-02";
+        startDate = "2026-01-05";
     } else if (currSemester == "Spring 2026") {
         startDate = "2026-01-26";
     } else if (currSemester == "Summer I 2026") {
@@ -338,13 +339,13 @@ function getCurrSemesterStartDate() {
     } else if (currSemester == "Winter 2027") {
         startDate = "2027-01-04";
     } else if (currSemester == "Spring 2027") {
-        startDate = "2027-01-25";
+        startDate = "2027-01-27";
     } else if (currSemester == "Summer I 2027") {
-        startDate = "2027-06-07";
+        startDate = "2027-06-01";
     } else if (currSemester == "Summer II 2027") {
-        startDate = "2027-07-19";
+        startDate = "2027-07-12";
     } else if (currSemester == "Fall 2027") {
-        startDate = "2027-08-30";
+        startDate = "TBD";
     } else {
         // Future semesters not supported. UMD will transition to a new system in Fall 2028.
         startDate = "TBD";
@@ -370,52 +371,54 @@ function getCurrSemesterStartDay(startDate) {
 
 function getCurrSemesterEndDate() {
     let currSemesterEndDate = "";
+
     if (currSemester == "Fall 2023") {
-        currSemesterEndDate = "20231212"
+        currSemesterEndDate = "20231211";
     } else if (currSemester == "Winter 2024") {
-        currSemesterEndDate = "20240123"
+        currSemesterEndDate = "20240122";
     } else if (currSemester == "Spring 2024") {
-        currSemesterEndDate = "20240510"
+        currSemesterEndDate = "20240509";
     } else if (currSemester == "Summer I 2024") {
-        currSemesterEndDate = "20240706"
+        currSemesterEndDate = "20240705";
     } else if (currSemester == "Summer II 2024") {
-        currSemesterEndDate = "20240817"
+        currSemesterEndDate = "20240816";
     } else if (currSemester == "Fall 2024") {
-        currSemesterEndDate = "20241210"
+        currSemesterEndDate = "20241209";
     } else if (currSemester == "Winter 2025") {
-        currSemesterEndDate = "20250123"
+        currSemesterEndDate = "20250122";
     } else if (currSemester == "Spring 2025") {
-        currSemesterEndDate = "20250514"
+        currSemesterEndDate = "20250513";
     } else if (currSemester == "Summer I 2025") {
-        currSemesterEndDate = "20250712"
+        currSemesterEndDate = "20250711";
     } else if (currSemester == "Summer II 2025") {
-        currSemesterEndDate = "20250823"
+        currSemesterEndDate = "20250822";
     } else if (currSemester == "Fall 2025") {
-        currSemesterEndDate = "20251213";
+        currSemesterEndDate = "20251212";
     } else if (currSemester == "Winter 2026") {
-        currSemesterEndDate = "20260122";
+        currSemesterEndDate = "20260123";
     } else if (currSemester == "Spring 2026") {
-        currSemesterEndDate = "20260513";
+        currSemesterEndDate = "20260508";
     } else if (currSemester == "Summer I 2026") {
-        currSemesterEndDate = "20260711";
+        currSemesterEndDate = "20260710";
     } else if (currSemester == "Summer II 2026") {
-        currSemesterEndDate = "20260822";
+        currSemesterEndDate = "20260821";
     } else if (currSemester == "Fall 2026") {
-        currSemesterEndDate = "20261212";
+        currSemesterEndDate = "20261211";
     } else if (currSemester == "Winter 2027") {
-        currSemesterEndDate = "20270121";
+        currSemesterEndDate = "20270122";
     } else if (currSemester == "Spring 2027") {
-        currSemesterEndDate = "20270512";
+        currSemesterEndDate = "20270511";
     } else if (currSemester == "Summer I 2027") {
-        currSemesterEndDate = "20270710";
+        currSemesterEndDate = "20270709";
     } else if (currSemester == "Summer II 2027") {
-        currSemesterEndDate = "20270821";
+        currSemesterEndDate = "20270820";
     } else if (currSemester == "Fall 2027") {
-        currSemesterEndDate = "20271214";
+        currSemesterEndDate = "TBD";
     } else {
         // Future semesters not supported. UMD will transition to a new system in Fall 2028.
         currSemesterEndDate = "TBD";
     }
+
     return currSemesterEndDate;
 }
 
