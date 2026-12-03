@@ -345,7 +345,7 @@ function getCurrSemesterStartDate() {
     } else if (currSemester == "Summer II 2027") {
         startDate = "2027-07-12";
     } else if (currSemester == "Fall 2027") {
-        startDate = "TBD";
+        startDate = "2027-08-30";
     } else {
         // Future semesters not supported. UMD will transition to a new system in Fall 2028.
         startDate = "TBD";
@@ -413,7 +413,7 @@ function getCurrSemesterEndDate() {
     } else if (currSemester == "Summer II 2027") {
         currSemesterEndDate = "20270820";
     } else if (currSemester == "Fall 2027") {
-        currSemesterEndDate = "TBD";
+        currSemesterEndDate = "20271213";
     } else {
         // Future semesters not supported. UMD will transition to a new system in Fall 2028.
         currSemesterEndDate = "TBD";
