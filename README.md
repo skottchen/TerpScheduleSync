@@ -51,9 +51,8 @@ Manually entering class schedules from Testudo into Google Calendar is a tedious
 - Refactored course import logic for better maintainability
 - Updated progress bar color
 
-## Contributing
-
-Contributions are welcome! Please email [testudodev1@gmail.com](mailto:testudodev1@gmail.com) with any suggestions, bug reports, or pull requests.
+**12/2/26:**
+- Fixed semester start and end dates
 
 ## License
 
