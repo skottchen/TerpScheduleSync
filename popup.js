@@ -1,5 +1,6 @@
-// Copyright (c) 2024-2025 Scott Chen
+// Copyright (c) 2024-2026 Scott Chen
 // This source code is licensed under the MIT License
+
 const importBtn = document.createElement("button");
 const link = document.querySelector('a');
 const popupBody = document.querySelector("body");
